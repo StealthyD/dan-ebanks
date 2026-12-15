@@ -501,10 +501,9 @@ h3 { font-size: 1.1rem; font-weight: 650; letter-spacing: -0.005em; }
 
 /* Responsive */
 @media (max-width: 30rem) {
-  .nav { width: calc(100% + 2.5rem); margin-inline: -1.25rem; padding-bottom: 0.35rem; overflow-x: auto; scrollbar-width: none; }
-  .nav::-webkit-scrollbar { display: none; }
-  .nav ul { flex-wrap: nowrap; justify-content: space-between; padding-inline: 0.55rem; min-width: max-content; }
-  .nav a:link, .nav a:visited { padding: 0 0.42rem; font-size: 0.875rem; }
+  .nav { width: 100%; padding-bottom: 0.45rem; }
+  .nav ul { flex-wrap: wrap; justify-content: space-evenly; gap: 0; }
+  .nav a:link, .nav a:visited { padding: 0 0.2rem; font-size: clamp(0.75rem, 3.45vw, 0.9rem); white-space: nowrap; }
   .actions .btn { width: 100%; }
   .portrait-badge { position: static; max-width: none; margin-top: 0.75rem; justify-content: center; box-shadow: var(--shadow-sm); }
   .header-inner { padding-top: 0.4rem; }
@@ -553,3 +552,9 @@ h3 { font-size: 1.1rem; font-weight: 650; letter-spacing: -0.005em; }
   .site-header { position: static; }
   a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 0.8em; word-break: break-all; }
 }
+
+/* Phone contact */
+.close-contact { position: relative; margin-top: 2rem; text-align: center; color: var(--band-muted); font-size: 1.05rem; }
+.close-contact a:link, .close-contact a:visited { color: #f4f8f5; font-weight: 600; text-decoration: underline; text-decoration-color: #d9b46a; text-decoration-thickness: 2px; }
+.footer-phone { color: var(--muted); font-size: 0.98rem; }
+.footer-phone a:link, .footer-phone a:visited { color: var(--ink); font-weight: 600; }
