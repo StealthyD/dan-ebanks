@@ -558,3 +558,20 @@ h3 { font-size: 1.1rem; font-weight: 650; letter-spacing: -0.005em; }
 .close-contact a:link, .close-contact a:visited { color: #f4f8f5; font-weight: 600; text-decoration: underline; text-decoration-color: #d9b46a; text-decoration-thickness: 2px; }
 .footer-phone { color: var(--muted); font-size: 0.98rem; }
 .footer-phone a:link, .footer-phone a:visited { color: var(--ink); font-weight: 600; }
+
+/* Privacy policy */
+.policy { padding-block: clamp(3rem, 7vw, 5.5rem); }
+.policy-wrap { max-width: 46rem; margin-inline: auto; }
+.policy h1 { font-family: var(--serif); font-weight: 400; font-size: clamp(2.5rem, 6vw, 4rem); line-height: 1.05; letter-spacing: -0.03em; margin-top: 1rem; }
+.policy-date { margin-top: 0.9rem; color: var(--muted); font-size: 0.95rem; }
+.policy-intro { margin-top: 1.75rem; font-size: 1.2rem; line-height: 1.6; }
+.policy h2 { font-size: clamp(1.5rem, 3vw, 1.9rem); margin-top: 2.5rem; }
+.policy h2 + p { margin-top: 0.75rem; }
+.policy p { line-height: 1.7; color: var(--muted); }
+.policy .policy-intro { color: var(--ink); }
+.policy p a:link, .policy p a:visited { color: var(--ink); }
+.policy-back { margin-top: 3rem; }
+.legal a:link, .legal a:visited { color: var(--muted); text-decoration: underline; text-underline-offset: 0.15em; }
+.legal a:hover { color: var(--ink); }
+.legal a[aria-current="page"] { color: var(--ink); text-decoration: none; }
+.footer-disclaimer { grid-column: 1 / -1; color: var(--muted); font-size: 0.9rem; max-width: 44rem; }
